@@ -19,3 +19,7 @@ app.get("/contact", (req, res) => {
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
 });
+
+app.get("/env", (req, res) => {
+  res.send(process.env.APP_NAME);
+});
